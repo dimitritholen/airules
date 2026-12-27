@@ -1,3 +1,5 @@
+> **Archived.** Built in June 2025 as `rules4`, a command-line tool that researches current best practices and writes rules files for Cursor, Claude, Copilot, Cline and Roo. Its model list dates from that time (GPT-4 Turbo, Claude 3 and 3.5), so expect to update it before use. No longer maintained.
+
 # rules4
 
 A universal CLI utility to configure AI rules files (e.g., .roo/rules, CLAUDE.md, .cursor/rules) for any project, based on the latest industry best practices via live Perplexity research.
